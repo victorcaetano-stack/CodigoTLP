@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.image.ImageView?>
+
+
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.exercicio4.SecondaryController">
+    <children>
+        <ImageView fx:id="imagem" fitHeight="150" fitWidth="120" />
+        <TextField fx:id="nome" promptText="Digite o nome" />
+        <TextField fx:id="preco" promptText="Digite o preco"/>
+        <TextField fx:id="quantidade" promptText="Digite a quantidade" />
+        
+        <HBox spacing="10.0">
+            <Button text="Adicionar" onAction="#adicionar" />
+            <Button text="Limpar" onAction="#limpar" />
+            <Button text="Editar" onAction="#editar"  />
+            <Button text="Excluir" onAction="#excluir" />
+        </HBox>
+        
+        <TableView fx:id="tabelaProdutos" prefHeight="250">
+            <columns>
+                <TableColumn fx:id="produtosNome" text="Nome" />
+                <TableColumn fx:id="produtosPreco" text="Preço" />
+                <TableColumn fx:id="produtosQuantidade" text="Quantidade" />
+            </columns>
+        </TableView>
+        
+        
+    </children>
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+</VBox>
